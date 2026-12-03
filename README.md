@@ -15,7 +15,7 @@ A console banking system written in **8086 assembly language** (MASM/TASM-style 
 - `;combine project 1.pdf`: the original source listing
 
 ## Run it
-Open `bank_system.asm` in [emu8086](https://emu8086-microprocessor-emulator.en.softonic.com/) (or any 8086 assembler that supports `.MODEL SMALL` and DOS `INT 21H`), then compile and run.
+Open `bank_system.asm` in emu8086 (or any 8086 assembler that supports `.MODEL SMALL` and DOS `INT 21H`), then compile and run.
 
 ## Concepts used
 Macros (`PRINT_MSG`, `INPUT_2DIGIT`, `PRINT_DIGIT4`...), DOS interrupts for I/O, arrays of words/bytes in the data segment, conditional jumps and loops, register arithmetic.
